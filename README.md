@@ -1,30 +1,27 @@
-# Shardul Dubey
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Shardul Dubey, co-founder of DT Technology. I design and build software for web, mobile and AI.">
+</picture>
 
-I design and build software products end to end: mobile, web, and the data and AI systems behind them.
+<a href="https://www.dttechnologys.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/company-dark.svg">
+    <img src="assets/company-light.svg" width="100%" alt="DT Technology, the company I co-founded. We plan, build and improve digital products for startups and growing businesses. Visit dttechnologys.com">
+  </picture>
+</a>
 
-### Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/yatna-dark.svg">
+  <img src="assets/yatna-light.svg" width="100%" alt="Yatna Document, in development: offline PDF tools for Android, in English and Hindi. Your documents stay on your device.">
+</picture>
 
-| Project | What it does | Built with |
-|---|---|---|
-| **Yatna Document** (in development) | Offline-first PDF toolkit for Android in English and Hindi: merge, split, compress, organize and edit, all on the device | Flutter, Dart isolates, Kotlin, GitHub Actions |
-| [**DT Technology website**](https://www.dttechnologys.com) | Prerendered marketing site with a hand-written WebGL ribbon | React, TypeScript, Vite, GLSL |
-| [**Data Deduplication**](https://github.com/codera2z/Data_Deduplication) | Versioned file store that saves repeated data once; a near-copy of a 104 KB sample needed about 80% less space. Began as a four-person B.Tech. project in 2020, rebuilt in 2026 | Java, MySQL, SHA-256 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Tools I use: Python, TypeScript, Kotlin, Dart, Java, C++, Flutter, React, Vite, WebGL, MySQL and GitHub Actions">
+</picture>
 
-### How I work
-
-- **Privacy by design:** Yatna Document processes files on the phone and never overwrites the original.
-- **Automated checks:** formatting, static analysis, tests and dependency scanning run in CI.
-- **Written decisions:** scope, trade-offs and known limits are recorded alongside the code.
-
-### Toolbox
-
-**Languages:** Python, TypeScript, Dart, Kotlin, Java, SQL, C++  
-**Product:** Flutter, React, Vite, WebGL  
-**Delivery:** GitHub Actions, automated testing, dependency scanning
-
-<!-- Add when the repos are public, with a measured result for each:
-### Data science and AI
-| Project | Question it answers | Result |
--->
-
-<!-- Add the links you want public: LinkedIn, website, email -->
+<p align="center">
+  <a href="https://www.dttechnologys.com"><b>Work with us</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/codera2z/Data_Deduplication">Earlier work: Data Deduplication</a>
+</p>
