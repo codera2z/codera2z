@@ -13,7 +13,24 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ![Kotlin](assets/kotlin.svg)
 ![SQL](assets/sql.svg)
 
-### Tools in my projects
+### AI and machine learning
+![PyTorch](assets/pytorch.svg)
+![Hugging Face](assets/huggingface.svg)
+![LangGraph](assets/langgraph.svg)
+![LiveKit](assets/livekit.svg)
+![Claude API](assets/claude.svg)
+![MediaPipe](assets/mediapipe.svg)
+![OpenCV](assets/opencv.svg)
+
+### Cloud and backend
+![AWS](assets/aws.svg)
+![Docker](assets/docker.svg)
+![FastAPI](assets/fastapi.svg)
+![PostgreSQL](assets/postgresql.svg)
+![Redis](assets/redis.svg)
+![Terraform](assets/terraform.svg)
+
+### Apps and web
 ![React](assets/react.svg)
 ![Vite](assets/vite.svg)
 ![Flutter](assets/flutter.svg)
@@ -23,5 +40,8 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ### Projects
 - **[DT Technology](https://www.dttechnologys.com)** <img src="assets/live.svg" width="14" height="22" align="middle" alt=""> live: my company, building digital products for startups and growing businesses
 - **Yatna Document** <img src="assets/progress.svg" width="14" height="22" align="middle" alt=""> in progress: offline PDF tools for Android, in English and Hindi
-- **Hindi document AI** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: reading real-world Hindi forms and bills
-- **Agent safety tester** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: checking if hidden instructions can hijack an AI agent
+- **AI receptionist** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: answers missed calls and books appointments for local businesses
+- **Daily check-in calls** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: a friendly AI call for ageing parents, with alerts to family
+- **AI cricket coach** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: batting and bowling feedback from a phone video
+
+<sub>The AI and cloud tools above are the stack for the three new builds.</sub>
