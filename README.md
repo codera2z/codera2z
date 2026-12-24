@@ -4,14 +4,6 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/build-dark.svg"><img src="assets/build-light.svg" height="34" alt="I build web apps, mobile apps and AI products"></picture>
 
-### Languages
-![Python](assets/python.svg)
-![C++](assets/cplusplus.svg)
-![TypeScript](assets/typescript.svg)
-![Java](assets/openjdk.svg)
-![Kotlin](assets/kotlin.svg)
-![Dart](assets/dart.svg)
-
 ### AI and machine learning
 ![PyTorch](assets/pytorch.svg)
 ![Hugging Face](assets/huggingface.svg)
@@ -19,8 +11,8 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ![MCP](assets/modelcontextprotocol.svg)
 ![vLLM](assets/vllm.svg)
 ![Ollama](assets/ollama.svg)
+![ONNX](assets/onnx.svg)
 ![LiveKit](assets/livekit.svg)
-![OpenCV](assets/opencv.svg)
 
 ### Cloud and data
 ![AWS](assets/aws.svg)
@@ -30,11 +22,13 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ![Kafka](assets/apachekafka.svg)
 ![PostgreSQL](assets/postgresql.svg)
 ![Redis](assets/redis.svg)
-![GitHub Actions](assets/githubactions.svg)
+![OpenTelemetry](assets/opentelemetry.svg)
 
 ### Product engineering
+![TypeScript](assets/typescript.svg)
 ![React](assets/react.svg)
 ![Flutter](assets/flutter.svg)
+![Kotlin](assets/kotlin.svg)
 ![WebGL](assets/webgl.svg)
 ![FastAPI](assets/fastapi.svg)
 
