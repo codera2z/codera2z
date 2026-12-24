@@ -43,5 +43,3 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 - **AI receptionist** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: answers missed calls and books appointments for local businesses
 - **Daily check-in calls** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: a friendly AI call for ageing parents, with alerts to family
 - **AI cricket coach** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: batting and bowling feedback from a phone video
-
-<sub>The AI and cloud tools above are the stack for the three new builds.</sub>
