@@ -24,7 +24,7 @@ Co-founder and Forward Deployed Engineer at [DT Technology](https://www.dttechno
 ![Redis](assets/redis.svg)
 ![OpenTelemetry](assets/opentelemetry.svg)
 
-### Web and mobile
+### Apps, interfaces and APIs
 ![TypeScript](assets/typescript.svg)
 ![React](assets/react.svg)
 ![Flutter](assets/flutter.svg)
