@@ -8,7 +8,7 @@ I design and build software products end to end: mobile, web, and the data and A
 |---|---|---|
 | **Yatna Document** (in development) | Offline-first PDF toolkit for Android in English and Hindi: merge, split, compress, organize and edit, all on the device | Flutter, Dart isolates, Kotlin, GitHub Actions |
 | [**DT Technology website**](https://www.dttechnologys.com) | Prerendered marketing site with a hand-written WebGL ribbon | React, TypeScript, Vite, GLSL |
-| [**Data Deduplication**](https://github.com/codera2z/Data_Deduplication) | Splits files at content-defined boundaries and fingerprints each chunk to detect repeats. Four-person B.Tech. project, 2020 | Java, MySQL, SHA-256 |
+| [**Data Deduplication**](https://github.com/codera2z/Data_Deduplication) | Versioned file store that saves repeated data once; a near-copy of a 104 KB sample needed about 80% less space. Began as a four-person B.Tech. project in 2020, rebuilt in 2026 | Java, MySQL, SHA-256 |
 
 ### How I work
 
