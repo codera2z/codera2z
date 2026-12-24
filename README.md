@@ -1,6 +1,6 @@
 # Hi, I'm Shardul <img src="assets/wave.svg" width="34" height="34" align="top" alt="👋">
 
-Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com).
+Co-founder and Forward Deployed Engineer at [DT Technology](https://www.dttechnologys.com).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/build-dark.svg"><img src="assets/build-light.svg" height="34" alt="I build web apps, mobile apps and AI products"></picture>
 
@@ -24,7 +24,7 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ![Redis](assets/redis.svg)
 ![OpenTelemetry](assets/opentelemetry.svg)
 
-### Product engineering
+### Web and mobile
 ![TypeScript](assets/typescript.svg)
 ![React](assets/react.svg)
 ![Flutter](assets/flutter.svg)
