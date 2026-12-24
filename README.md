@@ -7,35 +7,36 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 ### Languages
 ![Python](assets/python.svg)
 ![C++](assets/cplusplus.svg)
-![Java](assets/openjdk.svg)
 ![TypeScript](assets/typescript.svg)
-![Dart](assets/dart.svg)
+![Java](assets/openjdk.svg)
 ![Kotlin](assets/kotlin.svg)
-![SQL](assets/sql.svg)
+![Dart](assets/dart.svg)
 
 ### AI and machine learning
 ![PyTorch](assets/pytorch.svg)
 ![Hugging Face](assets/huggingface.svg)
 ![LangGraph](assets/langgraph.svg)
+![MCP](assets/modelcontextprotocol.svg)
+![vLLM](assets/vllm.svg)
+![Ollama](assets/ollama.svg)
 ![LiveKit](assets/livekit.svg)
-![Claude API](assets/claude.svg)
-![MediaPipe](assets/mediapipe.svg)
 ![OpenCV](assets/opencv.svg)
 
-### Cloud and backend
+### Cloud and data
 ![AWS](assets/aws.svg)
+![Kubernetes](assets/kubernetes.svg)
+![Terraform](assets/terraform.svg)
 ![Docker](assets/docker.svg)
-![FastAPI](assets/fastapi.svg)
+![Kafka](assets/apachekafka.svg)
 ![PostgreSQL](assets/postgresql.svg)
 ![Redis](assets/redis.svg)
-![Terraform](assets/terraform.svg)
+![GitHub Actions](assets/githubactions.svg)
 
-### Apps and web
+### Product engineering
 ![React](assets/react.svg)
-![Vite](assets/vite.svg)
 ![Flutter](assets/flutter.svg)
 ![WebGL](assets/webgl.svg)
-![GitHub Actions](assets/githubactions.svg)
+![FastAPI](assets/fastapi.svg)
 
 ### Projects
 - **[DT Technology](https://www.dttechnologys.com)** <img src="assets/live.svg" width="14" height="22" align="middle" alt=""> live: my company, building digital products for startups and growing businesses
