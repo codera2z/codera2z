@@ -1,6 +1,6 @@
 # Hi, I'm codera2z 👋
 
-I build web, mobile and desktop-side software.
+I build web and mobile apps.
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
