@@ -11,10 +11,9 @@ Co-founder and Forward Deployed Engineer at [DT Technology](https://www.dttechno
 ![MCP](assets/modelcontextprotocol.svg)
 ![vLLM](assets/vllm.svg)
 ![Ollama](assets/ollama.svg)
-![ONNX](assets/onnx.svg)
 ![LiveKit](assets/livekit.svg)
 
-### Cloud and data
+### Cloud, data and infrastructure
 ![AWS](assets/aws.svg)
 ![Kubernetes](assets/kubernetes.svg)
 ![Terraform](assets/terraform.svg)
@@ -33,8 +32,8 @@ Co-founder and Forward Deployed Engineer at [DT Technology](https://www.dttechno
 ![FastAPI](assets/fastapi.svg)
 
 ### Projects
-- **[DT Technology](https://www.dttechnologys.com)** <img src="assets/live.svg" width="14" height="22" align="middle" alt=""> live: my company, building digital products for startups and growing businesses
-- **Yatna Document** <img src="assets/progress.svg" width="14" height="22" align="middle" alt=""> in progress: offline PDF tools for Android, in English and Hindi
-- **AI receptionist** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: answers missed calls and books appointments for local businesses
-- **Daily check-in calls** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: a friendly AI call for ageing parents, with alerts to family
-- **AI cricket coach** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> up next: batting and bowling feedback from a phone video
+- **[DT Technology](https://www.dttechnologys.com)** <img src="assets/live.svg" width="14" height="22" align="middle" alt=""> live: co-founded company delivering digital products for startups and growing businesses
+- **Yatna Document** <img src="assets/progress.svg" width="14" height="22" align="middle" alt=""> in development: offline PDF toolkit for Android, in English and Hindi
+- **AI receptionist** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> planned: missed-call handling and appointment booking for local businesses
+- **Daily check-in calls** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> planned: AI wellbeing calls for older parents, with family alerts
+- **AI cricket coach** <img src="assets/next.svg" width="14" height="22" align="middle" alt=""> planned: batting and bowling feedback from phone video
