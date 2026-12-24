@@ -5,20 +5,20 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/build-dark.svg"><img src="assets/build-light.svg" height="34" alt="I build web apps, mobile apps and AI products"></picture>
 
 ### Languages
-<img src="assets/python.svg" height="26" alt="Python">
-<img src="assets/cplusplus.svg" height="26" alt="C++">
-<img src="assets/openjdk.svg" height="26" alt="Java">
-<img src="assets/typescript.svg" height="26" alt="TypeScript">
-<img src="assets/dart.svg" height="26" alt="Dart">
-<img src="assets/kotlin.svg" height="26" alt="Kotlin">
-<img src="assets/sql.svg" height="26" alt="SQL">
+![Python](assets/python.svg)
+![C++](assets/cplusplus.svg)
+![Java](assets/openjdk.svg)
+![TypeScript](assets/typescript.svg)
+![Dart](assets/dart.svg)
+![Kotlin](assets/kotlin.svg)
+![SQL](assets/sql.svg)
 
 ### Tools in my projects
-<img src="assets/react.svg" height="26" alt="React">
-<img src="assets/vite.svg" height="26" alt="Vite">
-<img src="assets/flutter.svg" height="26" alt="Flutter">
-<img src="assets/webgl.svg" height="26" alt="WebGL">
-<img src="assets/githubactions.svg" height="26" alt="GitHub Actions">
+![React](assets/react.svg)
+![Vite](assets/vite.svg)
+![Flutter](assets/flutter.svg)
+![WebGL](assets/webgl.svg)
+![GitHub Actions](assets/githubactions.svg)
 
 ### Projects
 - **[DT Technology](https://www.dttechnologys.com)** <img src="assets/live.svg" width="14" height="22" align="middle" alt=""> live: my company, building digital products for startups and growing businesses
