@@ -11,7 +11,7 @@ Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com
       <sub>Live</sub>
     </td>
     <td width="423" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yatna-dark.svg"><img src="assets/yatna-light.svg" width="40" height="50" alt=""></picture><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pdf-dark.svg"><img src="assets/pdf-light.svg" width="40" height="50" alt=""></picture><br>
       <b>Yatna Document</b><br>
       Offline PDF tools for Android, in English and Hindi.<br>
       <sub>In development</sub>
