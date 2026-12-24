@@ -1,36 +1,25 @@
-### Shardul Dubey
+# Hi, I'm Shardul 👋
 
-Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com). I design and build web, mobile and AI products, from first idea to release.
+Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com). I build web, mobile and AI products.
 
-<table>
-  <tbody><tr>
-    <td width="423" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dt-dark.svg"><img src="assets/dt-light.svg" width="40" height="50" alt=""></picture><br>
-      <b><a href="https://www.dttechnologys.com">DT Technology</a></b><br>
-      Digital products for startups and growing businesses.<br>
-      <sub>Live</sub>
-    </td>
-    <td width="423" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pdf-dark.svg"><img src="assets/pdf-light.svg" width="40" height="50" alt=""></picture><br>
-      <b>Yatna Document</b><br>
-      Offline PDF tools for Android, in English and Hindi.<br>
-      <sub>In development</sub>
-    </td>
-  </tr></tbody>
-  <tbody><tr>
-    <td width="423" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hindi-dark.svg"><img src="assets/hindi-light.svg" width="40" height="50" alt=""></picture><br>
-      <b>Hindi document AI</b><br>
-      Reading real-world Hindi forms and bills.<br>
-      <sub>Up next</sub>
-    </td>
-    <td width="423" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg"><img src="assets/agent-light.svg" width="40" height="50" alt=""></picture><br>
-      <b>Agent safety tester</b><br>
-      Checks if hidden instructions can hijack an agent.<br>
-      <sub>Up next</sub>
-    </td>
-  </tr></tbody>
-</table>
+### Languages
+![Python](assets/badges/python.svg)
+![C++](assets/badges/cplusplus.svg)
+![Java](assets/badges/openjdk.svg)
+![TypeScript](assets/badges/typescript.svg)
+![Dart](assets/badges/dart.svg)
+![Kotlin](assets/badges/kotlin.svg)
+![SQL](assets/badges/mysql.svg)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" height="20" alt="Python, TypeScript, React, Flutter, Kotlin and GitHub Actions"></picture>
+### Tools in my projects
+![React](assets/badges/react.svg)
+![Vite](assets/badges/vite.svg)
+![Flutter](assets/badges/flutter.svg)
+![WebGL](assets/badges/webgl.svg)
+![GitHub Actions](assets/badges/githubactions.svg)
+
+### Projects
+- **[DT Technology](https://www.dttechnologys.com)**: my company, building digital products for startups and growing businesses
+- **Yatna Document** (in progress): offline PDF tools for Android, in English and Hindi
+- **Hindi document AI** (up next): reading real-world Hindi forms and bills
+- **Agent safety tester** (up next): checking if hidden instructions can hijack an AI agent
