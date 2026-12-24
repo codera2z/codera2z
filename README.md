@@ -1,27 +1,36 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Shardul Dubey, co-founder of DT Technology. I design and build software for web, mobile and AI.">
-</picture>
+### Shardul Dubey
 
-<a href="https://www.dttechnologys.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/company-dark.svg">
-    <img src="assets/company-light.svg" width="100%" alt="DT Technology, the company I co-founded. We plan, build and improve digital products for startups and growing businesses. Visit dttechnologys.com">
-  </picture>
-</a>
+Product engineer and co-founder of [DT Technology](https://www.dttechnologys.com). I design and build web, mobile and AI products, from first idea to release.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/yatna-dark.svg">
-  <img src="assets/yatna-light.svg" width="100%" alt="Yatna Document, in development: offline PDF tools for Android, in English and Hindi. Your documents stay on your device.">
-</picture>
+<table>
+  <tbody><tr>
+    <td width="423" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dt-dark.svg"><img src="assets/dt-light.svg" width="40" height="50" alt=""></picture><br>
+      <b><a href="https://www.dttechnologys.com">DT Technology</a></b><br>
+      Digital products for startups and growing businesses.<br>
+      <sub>Live</sub>
+    </td>
+    <td width="423" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yatna-dark.svg"><img src="assets/yatna-light.svg" width="40" height="50" alt=""></picture><br>
+      <b>Yatna Document</b><br>
+      Offline PDF tools for Android, in English and Hindi.<br>
+      <sub>In development</sub>
+    </td>
+  </tr></tbody>
+  <tbody><tr>
+    <td width="423" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hindi-dark.svg"><img src="assets/hindi-light.svg" width="40" height="50" alt=""></picture><br>
+      <b>Hindi document AI</b><br>
+      Reading real-world Hindi forms and bills.<br>
+      <sub>Up next</sub>
+    </td>
+    <td width="423" valign="top">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg"><img src="assets/agent-light.svg" width="40" height="50" alt=""></picture><br>
+      <b>Agent safety tester</b><br>
+      Checks if hidden instructions can hijack an agent.<br>
+      <sub>Up next</sub>
+    </td>
+  </tr></tbody>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Tools I use: Python, TypeScript, Kotlin, Dart, Java, C++, Flutter, React, Vite, WebGL, MySQL and GitHub Actions">
-</picture>
-
-<p align="center">
-  <a href="https://www.dttechnologys.com"><b>Work with us</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/codera2z/Data_Deduplication">Earlier work: Data Deduplication</a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" height="20" alt="Python, TypeScript, React, Flutter, Kotlin and GitHub Actions"></picture>
